@@ -1,4 +1,4 @@
-# Orbital-Trajectory-Simulator
+
 # Earth-Moon-Orbital-Mechanics-Simulation
 
 **MATLAB Orbital Mechanics Project | Numerical Integration & Astrodynamics**  
